@@ -72,7 +72,7 @@ flowchart LR
   F --> G[Verify with suitable evidence]
 ```
 
-## Skills
+## Catalog
 
 Browse **41 skills** for Dart, architecture, UI, media, payments, APIs, testing, debugging, and release delivery.
 
