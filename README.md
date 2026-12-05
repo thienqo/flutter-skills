@@ -4,11 +4,11 @@
 [![Validation](https://github.com/thienqo/flutter-skills/actions/workflows/validate-repository.yml/badge.svg)](https://github.com/thienqo/flutter-skills/actions/workflows/validate-repository.yml)
 [![License](https://img.shields.io/badge/License-BSD--3--Clause-blue)](LICENSE)
 
-Agent Skills for building, reviewing, testing, and shipping Flutter and Dart apps, informed by real-world projects.
+Practical Agent Skills for building, reviewing, testing, and shipping Flutter and Dart apps.
 
-Give your coding agent focused guidance that respects your project's architecture and packages, checks API assumptions, and backs completion claims with verification evidence.
+Focused guidance that respects your architecture and packages, checks API assumptions, and backs completion claims with evidence.
 
-## Install
+## Quick start
 
 Choose your agent and skills interactively:
 
@@ -16,9 +16,12 @@ Choose your agent and skills interactively:
 npx @thiennc/flutter-skills
 ```
 
-Installs into the current project. Add `--global` to use across projects.
+This installs skills in the current project. Add `--global` to install them for your user account.
 
-Or use presets, auto-detection, and lifecycle commands:
+<details>
+<summary>Other install options</summary>
+
+### Presets and lifecycle
 
 ```sh
 npx @thiennc/flutter-skills --preset core     # Core workflow, Dart 3, architecture, state, testing
@@ -29,8 +32,7 @@ npx @thiennc/flutter-skills update            # Update installed Flutter skills
 npx @thiennc/flutter-skills remove --all      # Uninstall the Flutter skills this package installed
 ```
 
-<details>
-<summary>Install as a Codex or Claude Code plugin</summary>
+### Codex and Claude Code plugins
 
 Codex:
 
@@ -46,9 +48,11 @@ Claude Code:
 /plugin install thienqo-flutter-skills@flutter-skills
 ```
 
-</details>
+### VS Code
 
-In VS Code, open **Extensions**, search for `thienqo.flutter-skills`, and select **Install**. [View in the Marketplace](https://marketplace.visualstudio.com/items?itemName=thienqo.flutter-skills).
+You can also install it from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=thienqo.flutter-skills).
+
+</details>
 
 ## Use
 
@@ -56,9 +60,21 @@ After installation, describe your Flutter task in plain language. Agents with au
 
 In Codex, type `$flutter-app-workflow` for end-to-end feature delivery or name a specialist such as `$flutter-openapi-client` for Swagger work. [Codex skill invocation](https://learn.chatgpt.com/docs/build-skills)
 
-## Catalog
+## How it works
 
-**41 skills** covering Dart, architecture, UI, media, payments, APIs, configuration, testing, debugging, and release delivery.
+```mermaid
+flowchart LR
+  A[Choose skills<br/>Preset · auto-detect · individual] --> B[Install for your agent]
+  C[Describe your task] --> D[Select or invoke a matching skill]
+  B --> D
+  D --> E[Read focused guidance<br/>and relevant references]
+  E --> F[Do the work]
+  F --> G[Verify with suitable evidence]
+```
+
+## Skills
+
+Browse **41 skills** for Dart, architecture, UI, media, payments, APIs, testing, debugging, and release delivery.
 
 <details>
 <summary>Browse all skills</summary>
@@ -80,8 +96,8 @@ In Codex, type `$flutter-app-workflow` for end-to-end feature delivery or name a
 
 ## Quality
 
-**278 behavior-focused evaluation cases** and **98 cross-catalog routing cases** define expected behavior and skill selection. See [measured results](benchmarks/README.md) and [contribution guidelines](CONTRIBUTING.md).
+The collection is checked against **278 behavior-focused evaluation cases** and **98 cross-catalog routing cases**. See the [measured results](benchmarks/README.md) or [contribution guidelines](CONTRIBUTING.md).
 
 ## License
 
-[BSD 3-Clause](LICENSE). Independent project; not affiliated with or endorsed by Google or the Flutter team. Flutter and Dart are trademarks of Google LLC.
+[BSD 3-Clause](LICENSE). Independent project; not affiliated with or endorsed by Google or the Flutter team. Flutter and Dart are trademarks of Google LLC. Questions? Contact thienngo.tech@gmail.com.
